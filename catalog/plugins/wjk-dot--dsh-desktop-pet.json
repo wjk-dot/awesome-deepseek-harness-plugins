@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wjk-dot/dsh-desktop-pet",
+  "name": "dsh-desktop-pet",
+  "repository": "https://github.com/wjk-dot/dsh-desktop-pet",
+  "category": "fun",
+  "description": {
+    "en": "A cross-platform desktop pet companion for DeepSeek Harness. It provides a native floating conversation window, shared Agent sessions, task status, cancellation, workspace history synchronization, and optional screenshot analysis through Qwen-MM-Plugins.",
+    "zh": "DeepSeek Harness 的跨平台桌宠伴侣，提供原生悬浮对话窗口、共享 Agent 会话、任务状态、任务取消、工作区历史同步，以及基于 Qwen-MM-Plugins 的可选截图分析能力。"
+  },
+  "added": "2026-08-21"
+}
